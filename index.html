@@ -7,6 +7,7 @@
   <title>Money Mind | Youth-Led Financial Empowerment</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="wealth-game.css" />
 </head>
 <body>
   <header class="site-header" id="top">
@@ -20,7 +21,13 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#departments">Departments</a>
-      <a href="#events">Events</a>
+      <details class="event-dropdown">
+        <summary>Events <span aria-hidden="true">⌄</span></summary>
+        <div class="event-dropdown-menu">
+          <a href="#events">Events overview</a>
+          <a href="wealth-game.html">The Wealth Game</a>
+        </div>
+      </details>
       <a href="#get-involved">Get Involved</a>
       <a href="#contact" class="nav-cta">Connect</a>
     </nav>
@@ -177,6 +184,16 @@
       </div>
     </article>
 
+    <article class="wealth-preview">
+      <div class="wealth-preview-label">30+<small>Attendees</small></div>
+      <div class="wealth-preview-copy">
+        <p class="eyebrow">PAST EVENT · ONLINE SEMINAR</p>
+        <h3>The Wealth Game</h3>
+        <p>Our first financial literacy seminar with Rishy Kulasingam and Hamza Abdu. Explore the lessons, guest speakers and highlights from the event.</p>
+        <a class="button button-gold" href="wealth-game.html">Explore The Wealth Game →</a>
+      </div>
+    </article>
+
   </div>
 </section>
     <section class="section involvement" id="get-involved">
@@ -243,5 +260,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="wealth-game.js"></script>
 </body>
 </html>
